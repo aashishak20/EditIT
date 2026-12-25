@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compress - EditIT</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Libraries for PDF Compression -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">EditIT <span class="brand-tag">PRO</span></a>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="compress.html" class="active">Compress</a>
+        <a href="converter.html">Converter</a>
+        <a href="resizer.html">Resizer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Compress <span>Files</span></h1>
+      <p>Shrink JPG, PNG, WEBP, and PDF files while keeping previews crisp.</p>
+    </section>
+
+    <!-- Compress Image -->
+    <section class="card">
+      <h2>Compress Image (JPG, PNG, WEBP)</h2>
+      <label for="imgInput">Choose Image</label>
+      <input type="file" id="imgInput" accept="image/*">
+
+      <label for="imgQuality">Quality: <span id="imgQualityVal">70</span>%</label>
+      <input type="range" id="imgQuality" min="10" max="100" value="70">
+
+      <button id="compressImgBtn">Compress Image</button>
+      <div id="imgResult"></div>
+    </section>
+
+    <!-- Compress PDF -->
+    <section class="card">
+      <h2>Compress PDF</h2>
+      <label for="pdfInput">Choose PDF</label>
+      <input type="file" id="pdfInput" accept="application/pdf">
+
+      <label for="pdfLevel">Compression Level</label>
+      <select id="pdfLevel">
+        <option value="0.4">Extreme (Smallest size)</option>
+        <option value="0.6" selected>Recommended (Balanced)</option>
+        <option value="0.8">High Quality (Larger size)</option>
+      </select>
+
+      <button id="compressPdfBtn">Compress PDF</button>
+      <div id="pdfResult"></div>
+    </section>
+  </main>
+    
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>EditIT</strong>
+      <p>Fast, browser-based PDF &amp; image tools. Your files stay on your device.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 EditIT. All rights reserved.</p>
+  </div>
+</footer>
+
+  <script src="nav.js"></script>
+  <script src="compress.js"></script>
+</body>
+</html>

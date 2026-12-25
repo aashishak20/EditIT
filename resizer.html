@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Resizer - EditIT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">EditIT <span class="brand-tag">PRO</span></a>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">&#9776;</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="compress.html">Compress</a>
+        <a href="converter.html">Converter</a>
+        <a href="resizer.html" class="active">Resizer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Resize <span>Images</span></h1>
+      <p>Set exact width and height in pixels with optional aspect ratio lock.</p>
+    </section>
+
+    <section class="card">
+      <h2>Image Resizer (Width & Height)</h2>
+
+      <label for="resizeInput">Choose Image</label>
+      <input type="file" id="resizeInput" accept="image/*">
+
+      <div id="origInfo" class="info" style="display:none;"></div>
+
+      <div class="grid-2">
+        <div>
+          <label for="widthInput">Width (px)</label>
+          <input type="number" id="widthInput" min="1" placeholder="e.g. 800">
+        </div>
+        <div>
+          <label for="heightInput">Height (px)</label>
+          <input type="number" id="heightInput" min="1" placeholder="e.g. 600">
+        </div>
+      </div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="lockRatio" checked>
+        <label for="lockRatio" style="margin:0;">Lock Aspect Ratio</label>
+      </div>
+
+      <label for="resizeFormat">Output Format</label>
+      <select id="resizeFormat">
+        <option value="image/jpeg">JPG</option>
+        <option value="image/png">PNG</option>
+        <option value="image/webp">WEBP</option>
+      </select>
+
+      <button id="resizeBtn">Resize Image</button>
+      <div id="resizeResult"></div>
+    </section>
+  </main>
+  
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>EditIT</strong>
+      <p>Fast, browser-based PDF &amp; image tools. Your files stay on your device.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 EditIT. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="nav.js"></script>
+  <script src="resizer.js"></script>
+</body>
+</html>
